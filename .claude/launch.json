@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "archive-static",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": ["-c", "cd /private/tmp/claude-501/-Users-eraii-Desktop---------2-2-----------/cfa01a23-427f-4e0b-95b5-232273807f57/scratchpad/site && exec python3 -m http.server 5173 --bind 127.0.0.1"],
+      "port": 5173
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+/* Internet Aesthetics Archive — base layer
+   1 Figma px = 1 * var(--u). --u is set in px by js/scale.js
+   (clientWidth, so the vertical scrollbar never causes horizontal overflow);
+   the CSS value below is the no-JS fallback. */
+
+/* @font-face rules live in css/fonts.css (fonts embedded as data: URIs so
+   they also load when index.html is opened directly from disk in Safari). */
+
+:root {
+  --u: calc(100vw / 1920);    /* fills the window width at any size */
+  --page-bg: #ffffff;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--page-bg);
+}
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+}
+
+/* 1920-wide artboard scaled to the full window width (width = 100% of the layout viewport) */
+.stage {
+  position: relative;
+  width: calc(1920 * var(--u));
+  margin: 0 auto;
+}
+.frame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;           /* both Figma frames clip their content */
+}
+#hero     { height: calc(var(--hero-h, 1158) * var(--u)); }
+/* hero fit (see js/scale.js): title keeps its +1 ink nudge, the cue keeps its
+   distance from the hero bottom; sizes are never changed */
+#hero [data-node="11:3455"] { top: calc((var(--title-y, 307) + 1) * var(--u)); }
+#hero [data-node="39:239"],
+#hero [data-node="39:210"] { top: calc((var(--y) + var(--hero-dy, 0)) * var(--u)); }
+#timeline { height: calc(5776 * var(--u)); }
+
+/* every Figma node: absolute box in design px, relative to its parent node */
+.n {
+  position: absolute;
+  margin: 0;
+  left:   calc(var(--x) * var(--u));
+  top:    calc(var(--y) * var(--u));
+  width:  calc(var(--w) * var(--u));
+  height: calc(var(--h) * var(--u));
+}
+img.n { display: block; max-width: none; }
+
+/* raster fills ------------------------------------------------------- */
+/* .n.r = position/animation box, .fx = shadow filter layer. Filters never sit
+   on the animated element, and nothing inside .fx relies on overflow clipping
+   (WebKit clips/drops drop-shadows on the same element and ignores a child's
+   overflow:hidden inside a filter). Figma CROP fills = .bgcrop backgrounds. */
+.fx { position: absolute; inset: 0; }
+.r img { position: absolute; display: block; max-width: none; }
+.r img.fill  { inset: 0; width: 100%; height: 100%; object-fit: fill; }   /* Figma CROP, identity transform */
+.r img.cover { inset: 0; width: 100%; height: 100%; object-fit: cover; }  /* Figma FILL */
+.bgcrop { position: absolute; inset: 0; background-repeat: no-repeat; }  /* Figma CROP with imageTransform */
+
+/* text --------------------------------------------------------------- */
+.t {
+  white-space: pre;            /* Figma line breaks are explicit; never reflow */
+  font-size: calc(var(--fs) * var(--u));
+  line-height: calc(var(--lh) * var(--u));
+  letter-spacing: 0;
+  font-style: normal;
+  font-kerning: normal;
+  font-synthesis: none;
+}
+.ff-pretendard { font-family: "Pretendard Variable", Pretendard, sans-serif; }
+.ff-anton      { font-family: "Anton", sans-serif; }
+.ff-neodgm     { font-family: "NeoDunggeunmo Pro", monospace; }
+
+/* Figma stroke 2px OUTSIDE = 4px centred stroke painted under the fill */
+.stroke {
+  -webkit-text-stroke: calc(4 * var(--u)) #000000;
+  paint-order: stroke fill;
+}
+.rot { transform: rotate(var(--rot)); transform-origin: 50% 50%; }
+
+/* Figma inner shadow on stroked text (title, years): a stroke-less copy of the
+   text on top, filtered by #ishadow, so the blue tint follows the fill edge only */
+.ishadow::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+  color: inherit;
+  filter: url(#ishadow);
+  pointer-events: none;
+}
+.fx-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* Frutiger tag highlight (11:4078 / 11:4087 / 11:4142): gradient + layer blur 4.06 */
+.gloss {
+  border-radius: calc(12.48 * var(--u));
+  background: linear-gradient(to bottom, #ffffff 0%, rgba(255, 255, 255, 0) 115.63%);
+  filter: blur(calc(2.03 * var(--u)));
+}
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}

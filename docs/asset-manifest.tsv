@@ -1,0 +1,132 @@
+section	node	role	url	file
+hero	11:3454/39:240	sky (hero bg + timeline strip, shared)	https://www.figma.com/api/mcp/asset/7d355fa1-9941-4508-beab-da7bdc2ff6ce/44254.png	assets/img/hero_11-3454.png
+history	11:3925	img1 photo	https://www.figma.com/api/mcp/asset/97126ce1-718e-4a19-bba1-8435802c05f1/5dd9a.png	assets/img/history_11-3925.png
+history	11:3973	img2 photo	https://www.figma.com/api/mcp/asset/d28d5d51-3dc8-4e9d-bf9f-608f30b03b23/744f5.png	assets/img/history_11-3973.png
+history	11:3976	img3 photo	https://www.figma.com/api/mcp/asset/05c0cbfb-bd72-4d2c-be72-35ff1eb3d9cc/5f50a.png	assets/img/history_11-3976.png
+history	11:3952	img4 photo	https://www.figma.com/api/mcp/asset/11bc991d-2dcb-491d-8f00-d0ee25135a4c/e667f.png	assets/img/history_11-3952.png
+history	11:3966	img5 photo	https://www.figma.com/api/mcp/asset/42d98d43-7bbd-4133-84bd-7d83f27bd826/e163d.png	assets/img/history_11-3966.png
+history	11:3955	img6 photo	https://www.figma.com/api/mcp/asset/7bfac9a3-6003-437e-938e-5045020ba2d2/308b7.png	assets/img/history_11-3955.png
+history	11:3945	img7 photo	https://www.figma.com/api/mcp/asset/46eb9dbb-9537-46ac-bbb3-7bf8b7d52337/b2bfc.png	assets/img/history_11-3945.png
+history	11:3932	img8 photo	https://www.figma.com/api/mcp/asset/12fce8f4-793b-4e7d-b1ff-385586dbc90a/73c08.png	assets/img/history_11-3932.png
+history	11:3938	img9 photo	https://www.figma.com/api/mcp/asset/e1974533-8725-4e61-98f1-65467f4a5e11/71b50.png	assets/img/history_11-3938.png
+history	11:3923	label bar 1	https://www.figma.com/api/mcp/asset/c869f433-da55-4952-ab6b-b6ea43721c28/e7782.svg	assets/svg/history_11-3923.svg
+history	11:3970	label bar 2	https://www.figma.com/api/mcp/asset/f1ca5760-31b1-4bcc-af3a-1f7609d3ed34/11b48.svg	assets/svg/history_11-3970.svg
+history	11:3979	label bar 3	https://www.figma.com/api/mcp/asset/2c913bd2-6f7d-4c4d-a77a-5c6b440f2308/641fb.svg	assets/svg/history_11-3979.svg
+history	11:3949	label bar 4	https://www.figma.com/api/mcp/asset/da48b633-3941-4d2d-95e4-9f2a56664eef/6c328.svg	assets/svg/history_11-3949.svg
+history	11:3963	label bar 5	https://www.figma.com/api/mcp/asset/28a98719-f320-42c7-a6c2-639db3543f08/f61e8.svg	assets/svg/history_11-3963.svg
+history	11:3958	label bar 6	https://www.figma.com/api/mcp/asset/d6f19f1c-5d5c-409b-affe-e848dec48369/6fa97.svg	assets/svg/history_11-3958.svg
+history	11:3942	label bar 7	https://www.figma.com/api/mcp/asset/cb9478f0-2cbf-4d64-bee7-d274b058b7df/660c9.svg	assets/svg/history_11-3942.svg
+history	11:3929	label bar 8	https://www.figma.com/api/mcp/asset/fdeae483-3538-4ff0-93a6-23bb806ef300/afe6d.svg	assets/svg/history_11-3929.svg
+history	11:3936	label bar 9	https://www.figma.com/api/mcp/asset/ccce599f-b1dc-41d1-836c-d39225022d8d/cad47.svg	assets/svg/history_11-3936.svg
+grunge	11:3459	glow G	https://www.figma.com/api/mcp/asset/b6678cce-58b2-4242-ba13-df19735569c7/af505.svg	assets/svg/grunge_11-3459.svg
+grunge	11:3464	card1 paper bg	https://www.figma.com/api/mcp/asset/f8b849ef-56c1-4693-9a56-39ebc0fe5cc1/b6c90.png	assets/img/grunge_11-3464.png
+grunge	11:3478	card1 photo	https://www.figma.com/api/mcp/asset/f8b849ef-56c1-4693-9a56-39ebc0fe5cc1/4153c.png	assets/img/grunge_11-3478.png
+grunge	11:3480	card1 photo	https://www.figma.com/api/mcp/asset/f8b849ef-56c1-4693-9a56-39ebc0fe5cc1/7cf55.png	assets/img/grunge_11-3480.png
+grunge	11:3482	card1 photo	https://www.figma.com/api/mcp/asset/f8b849ef-56c1-4693-9a56-39ebc0fe5cc1/89f9d.png	assets/img/grunge_11-3482.png
+grunge	11:3484	card1 photo	https://www.figma.com/api/mcp/asset/f8b849ef-56c1-4693-9a56-39ebc0fe5cc1/4cf64.png	assets/img/grunge_11-3484.png
+grunge	11:3465	card1 torn-paper frame	https://www.figma.com/api/mcp/asset/f8b849ef-56c1-4693-9a56-39ebc0fe5cc1/270ad.svg	assets/svg/grunge_11-3465.svg
+grunge	11:3467	card1 highlight	https://www.figma.com/api/mcp/asset/f8b849ef-56c1-4693-9a56-39ebc0fe5cc1/194a4.svg	assets/svg/grunge_11-3467.svg
+grunge	11:3468	card1 highlight	https://www.figma.com/api/mcp/asset/f8b849ef-56c1-4693-9a56-39ebc0fe5cc1/2a35c.svg	assets/svg/grunge_11-3468.svg
+grunge	11:3492	radar paper bg	https://www.figma.com/api/mcp/asset/bfd5e084-ea16-4701-84ac-863854b990da/06309.png	assets/img/grunge_11-3492.png
+grunge	11:3499	radar ring 1	https://www.figma.com/api/mcp/asset/bfd5e084-ea16-4701-84ac-863854b990da/9eb4b.svg	assets/svg/grunge_11-3499.svg
+grunge	11:3512	radar ring 2	https://www.figma.com/api/mcp/asset/bfd5e084-ea16-4701-84ac-863854b990da/b2e19.svg	assets/svg/grunge_11-3512.svg
+grunge	11:3525	radar ring 3	https://www.figma.com/api/mcp/asset/bfd5e084-ea16-4701-84ac-863854b990da/9a034.svg	assets/svg/grunge_11-3525.svg
+grunge	11:3538	radar ring 4	https://www.figma.com/api/mcp/asset/bfd5e084-ea16-4701-84ac-863854b990da/7907e.svg	assets/svg/grunge_11-3538.svg
+grunge	11:3551	radar polygon	https://www.figma.com/api/mcp/asset/bfd5e084-ea16-4701-84ac-863854b990da/10489.svg	assets/svg/grunge_11-3551.svg
+grunge	11:3486	tag3 paper	https://www.figma.com/api/mcp/asset/163ee273-f28a-4452-877e-1f271ea82e62/46e36.png	assets/img/grunge_11-3486.png
+grunge	11:3461	tag4 paper	https://www.figma.com/api/mcp/asset/23707c19-6a0e-4b71-a0f5-07fb3ced1457/a1137.png	assets/img/grunge_11-3461.png
+grunge	11:3489	tag5 paper	https://www.figma.com/api/mcp/asset/3310e9f0-88ff-4906-b682-237355c37d3c/d3922.png	assets/img/grunge_11-3489.png
+y2k	11:3553	glow Y	https://www.figma.com/api/mcp/asset/f143d999-afca-412b-920d-60675a2c75af/69075.svg	assets/svg/y2k_11-3553.svg
+y2k	11:3625	card1 bg	https://www.figma.com/api/mcp/asset/f8e9c7b7-38ef-4572-9d7a-e45428cdb96a/431d9.png	assets/img/y2k_11-3625.png
+y2k	11:3626	card1 chrome frame	https://www.figma.com/api/mcp/asset/f8e9c7b7-38ef-4572-9d7a-e45428cdb96a/628c1.png	assets/img/y2k_11-3626.png
+y2k	11:3627	card1 inner panel	https://www.figma.com/api/mcp/asset/f8e9c7b7-38ef-4572-9d7a-e45428cdb96a/b2945.png	assets/img/y2k_11-3627.png
+y2k	11:3636	card1 title image (Y2K Futurism)	https://www.figma.com/api/mcp/asset/f8e9c7b7-38ef-4572-9d7a-e45428cdb96a/56c5b.png	assets/img/y2k_11-3636.png
+y2k	11:3639	card1 photo 0pBilu	https://www.figma.com/api/mcp/asset/f8e9c7b7-38ef-4572-9d7a-e45428cdb96a/28a66.png	assets/img/y2k_11-3639.png
+y2k	11:3641	card1 photo G88H7U	https://www.figma.com/api/mcp/asset/f8e9c7b7-38ef-4572-9d7a-e45428cdb96a/3ba0e.png	assets/img/y2k_11-3641.png
+y2k	11:3642	card1 photo	https://www.figma.com/api/mcp/asset/f8e9c7b7-38ef-4572-9d7a-e45428cdb96a/3ac48.png	assets/img/y2k_11-3642.png
+y2k	11:3643	card1 photo	https://www.figma.com/api/mcp/asset/f8e9c7b7-38ef-4572-9d7a-e45428cdb96a/d2284.png	assets/img/y2k_11-3643.png
+y2k	11:3628	card1 highlight	https://www.figma.com/api/mcp/asset/f8e9c7b7-38ef-4572-9d7a-e45428cdb96a/df3b1.svg	assets/svg/y2k_11-3628.svg
+y2k	11:3629	card1 highlight	https://www.figma.com/api/mcp/asset/f8e9c7b7-38ef-4572-9d7a-e45428cdb96a/cedf7.svg	assets/svg/y2k_11-3629.svg
+y2k	11:3630	card1 highlight	https://www.figma.com/api/mcp/asset/f8e9c7b7-38ef-4572-9d7a-e45428cdb96a/5956e.svg	assets/svg/y2k_11-3630.svg
+y2k	11:3564	radar chrome bg	https://www.figma.com/api/mcp/asset/8ef22a15-a801-41f7-8622-2d161e4c9795/27679.png	assets/img/y2k_11-3564.png
+y2k	11:3571	radar ring 1	https://www.figma.com/api/mcp/asset/8ef22a15-a801-41f7-8622-2d161e4c9795/98393.svg	assets/svg/y2k_11-3571.svg
+y2k	11:3584	radar ring 2	https://www.figma.com/api/mcp/asset/8ef22a15-a801-41f7-8622-2d161e4c9795/db4e6.svg	assets/svg/y2k_11-3584.svg
+y2k	11:3597	radar ring 3	https://www.figma.com/api/mcp/asset/8ef22a15-a801-41f7-8622-2d161e4c9795/2e9d7.svg	assets/svg/y2k_11-3597.svg
+y2k	11:3610	radar ring 4	https://www.figma.com/api/mcp/asset/8ef22a15-a801-41f7-8622-2d161e4c9795/a9816.svg	assets/svg/y2k_11-3610.svg
+y2k	11:3623	radar polygon	https://www.figma.com/api/mcp/asset/8ef22a15-a801-41f7-8622-2d161e4c9795/f2df7.svg	assets/svg/y2k_11-3623.svg
+y2k	11:3555	tag3 chrome	https://www.figma.com/api/mcp/asset/7a7971ba-ea73-4862-9811-f7760df27090/b1163.svg	assets/svg/y2k_11-3555.svg
+y2k	11:3558	tag4 chrome	https://www.figma.com/api/mcp/asset/a1952ed4-29e0-450a-a1f6-bd86ba59ec20/8e6c4.svg	assets/svg/y2k_11-3558.svg
+y2k	11:3561	tag5 chrome	https://www.figma.com/api/mcp/asset/264b1f49-a7fe-4a07-9320-aacbed0dec13/698fb.svg	assets/svg/y2k_11-3561.svg
+frutiger	11:3987	glow F	https://www.figma.com/api/mcp/asset/30077ce2-9c70-4ee5-8e57-be72faaccdb0/c4fdd.svg	assets/svg/frutiger_11-3987.svg
+frutiger	11:4090	card1 window outer	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/95d5c.svg	assets/svg/frutiger_11-4090.svg
+frutiger	11:4095	card1 title bar	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/2aa9f.svg	assets/svg/frutiger_11-4095.svg
+frutiger	11:4099	card1 content panel	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/27b77.svg	assets/svg/frutiger_11-4099.svg
+frutiger	11:4104	card1 arrow btn	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/eea4a.svg	assets/svg/frutiger_11-4104.svg
+frutiger	11:4111	card1 arrow btn	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/4ee3d.svg	assets/svg/frutiger_11-4111.svg
+frutiger	11:4119	card1 photo J3Digw	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/b58b3.png	assets/img/frutiger_11-4119.png
+frutiger	11:4131	card1 photo Q6UFuT	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/3e97f.png	assets/img/frutiger_11-4131.png
+frutiger	11:4133	card1 photo 6ayCiQ	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/96c90.png	assets/img/frutiger_11-4133.png
+frutiger	11:4134	card1 title image (Frutiger Aero)	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/ca7e2.png	assets/img/frutiger_11-4134.png
+frutiger	11:4120	card1 highlight	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/e55be.svg	assets/svg/frutiger_11-4120.svg
+frutiger	11:4121	card1 highlight	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/15b3e.svg	assets/svg/frutiger_11-4121.svg
+frutiger	11:4122	card1 highlight	https://www.figma.com/api/mcp/asset/3880f627-a507-4038-b7d8-41671368e696/f4ad0.svg	assets/svg/frutiger_11-4122.svg
+frutiger	11:3990	radar title bar	https://www.figma.com/api/mcp/asset/f1cc4a88-0f9a-4485-82f3-e530c731572f/7e95a.svg	assets/svg/frutiger_11-3990.svg
+frutiger	11:3994	radar panel	https://www.figma.com/api/mcp/asset/f1cc4a88-0f9a-4485-82f3-e530c731572f/3cf20.svg	assets/svg/frutiger_11-3994.svg
+frutiger	11:4004	radar ring 1	https://www.figma.com/api/mcp/asset/f1cc4a88-0f9a-4485-82f3-e530c731572f/8738d.svg	assets/svg/frutiger_11-4004.svg
+frutiger	11:4017	radar ring 2	https://www.figma.com/api/mcp/asset/f1cc4a88-0f9a-4485-82f3-e530c731572f/f5380.svg	assets/svg/frutiger_11-4017.svg
+frutiger	11:4030	radar ring 3	https://www.figma.com/api/mcp/asset/f1cc4a88-0f9a-4485-82f3-e530c731572f/08dc3.svg	assets/svg/frutiger_11-4030.svg
+frutiger	11:4043	radar ring 4	https://www.figma.com/api/mcp/asset/f1cc4a88-0f9a-4485-82f3-e530c731572f/343ae.svg	assets/svg/frutiger_11-4043.svg
+frutiger	11:4056	radar polygon	https://www.figma.com/api/mcp/asset/f1cc4a88-0f9a-4485-82f3-e530c731572f/421b5.svg	assets/svg/frutiger_11-4056.svg
+frutiger	11:4058	radar arrow btn	https://www.figma.com/api/mcp/asset/f1cc4a88-0f9a-4485-82f3-e530c731572f/87009.svg	assets/svg/frutiger_11-4058.svg
+frutiger	11:4065	radar arrow btn	https://www.figma.com/api/mcp/asset/f1cc4a88-0f9a-4485-82f3-e530c731572f/b4e3a.svg	assets/svg/frutiger_11-4065.svg
+frutiger	11:4081	tag3 pill	https://www.figma.com/api/mcp/asset/e62551d9-2ae7-4dd2-9fae-9465b7454c31/31f8e.svg	assets/svg/frutiger_11-4081.svg
+frutiger	11:4086	tag3 bottom gloss	https://www.figma.com/api/mcp/asset/e62551d9-2ae7-4dd2-9fae-9465b7454c31/ab8ce.svg	assets/svg/frutiger_11-4086.svg
+frutiger	11:4073	tag4 pill	https://www.figma.com/api/mcp/asset/4f78d011-4636-44ca-9a3f-e4b2372896fb/04481.svg	assets/svg/frutiger_11-4073.svg
+frutiger	11:4079	tag4 bottom gloss	https://www.figma.com/api/mcp/asset/4f78d011-4636-44ca-9a3f-e4b2372896fb/a7df3.svg	assets/svg/frutiger_11-4079.svg
+frutiger	11:4136	tag5 pill	https://www.figma.com/api/mcp/asset/5b80df38-40f5-4b12-bd19-3f0364d257dd/e385e.svg	assets/svg/frutiger_11-4136.svg
+frutiger	11:4141	tag5 bottom gloss	https://www.figma.com/api/mcp/asset/5b80df38-40f5-4b12-bd19-3f0364d257dd/f7352.svg	assets/svg/frutiger_11-4141.svg
+vaporwave	11:3645	glow V	https://www.figma.com/api/mcp/asset/970a7681-b11c-41bd-b637-1ca259c7a0de/37b9d.svg	assets/svg/vaporwave_11-3645.svg
+vaporwave	11:3719	card1 back panel (gradient+blur)	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/74299.svg	assets/svg/vaporwave_11-3719.svg
+vaporwave	11:3721	card1 grid clip MASK	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/dcac3.svg	assets/svg/vaporwave_11-3721.svg
+vaporwave	11:3723	card1 grid (masked)	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/747be.svg	assets/svg/vaporwave_11-3723.svg
+vaporwave	11:3752/11:3753	card1 panel layers (same file x2)	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/8302a.svg	assets/svg/vaporwave_11-3752.svg
+vaporwave	11:3754	card1 front panel	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/960b8.svg	assets/svg/vaporwave_11-3754.svg
+vaporwave	11:3755	card1 highlight	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/2b26b.svg	assets/svg/vaporwave_11-3755.svg
+vaporwave	11:3756	card1 highlight	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/81be1.svg	assets/svg/vaporwave_11-3756.svg
+vaporwave	11:3757	card1 highlight	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/466ee.svg	assets/svg/vaporwave_11-3757.svg
+vaporwave	11:3771	"card1 title ""Vaporwave"" (outlined vectors, shadow layer)"	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/d1361.svg	assets/svg/vaporwave_11-3771.svg
+vaporwave	11:3776	"card1 title ""Vaporwave"" (outlined vectors, front)"	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/7bd69.svg	assets/svg/vaporwave_11-3776.svg
+vaporwave	11:3765	card1 photo	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/956ea.png	assets/img/vaporwave_11-3765.jpg
+vaporwave	11:3766	card1 photo	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/86a0e.png	assets/img/vaporwave_11-3766.jpg
+vaporwave	11:3768	card1 photo R8o3uW	https://www.figma.com/api/mcp/asset/638c942d-361e-499d-9598-769ca39c3937/6aabe.png	assets/img/vaporwave_11-3768.png
+vaporwave	11:3656	radar panel back	https://www.figma.com/api/mcp/asset/33371a76-1ac0-4222-be95-1c7257e0256c/1a401.svg	assets/svg/vaporwave_11-3656.svg
+vaporwave	11:3657	radar panel mid	https://www.figma.com/api/mcp/asset/33371a76-1ac0-4222-be95-1c7257e0256c/1e3ce.svg	assets/svg/vaporwave_11-3657.svg
+vaporwave	11:3658	radar panel front (gradient)	https://www.figma.com/api/mcp/asset/33371a76-1ac0-4222-be95-1c7257e0256c/7e107.svg	assets/svg/vaporwave_11-3658.svg
+vaporwave	11:3665	radar ring 1	https://www.figma.com/api/mcp/asset/33371a76-1ac0-4222-be95-1c7257e0256c/d3fae.svg	assets/svg/vaporwave_11-3665.svg
+vaporwave	11:3678	radar ring 2	https://www.figma.com/api/mcp/asset/33371a76-1ac0-4222-be95-1c7257e0256c/27399.svg	assets/svg/vaporwave_11-3678.svg
+vaporwave	11:3691	radar ring 3	https://www.figma.com/api/mcp/asset/33371a76-1ac0-4222-be95-1c7257e0256c/d282c.svg	assets/svg/vaporwave_11-3691.svg
+vaporwave	11:3704	radar ring 4	https://www.figma.com/api/mcp/asset/33371a76-1ac0-4222-be95-1c7257e0256c/ce6f6.svg	assets/svg/vaporwave_11-3704.svg
+vaporwave	11:3717	radar polygon	https://www.figma.com/api/mcp/asset/33371a76-1ac0-4222-be95-1c7257e0256c/1b011.svg	assets/svg/vaporwave_11-3717.svg
+vaporwave	11:3647	tag3	https://www.figma.com/api/mcp/asset/9250908d-5236-4fb6-b66b-7b2c107f3584/e7727.svg	assets/svg/vaporwave_11-3647.svg
+vaporwave	11:3653	tag4	https://www.figma.com/api/mcp/asset/19500b8a-1aae-4b09-9e7b-96b2638d16d6/201fc.svg	assets/svg/vaporwave_11-3653.svg
+vaporwave	11:3650	tag5	https://www.figma.com/api/mcp/asset/40a71e69-94b9-45fa-8d0d-d0580abd4fb3/33df8.svg	assets/svg/vaporwave_11-3650.svg
+webcore	11:3782	glow W	https://www.figma.com/api/mcp/asset/f26e5c7e-1c8f-46e5-94d2-0e49a95885ec/275c9.svg	assets/svg/webcore_11-3782.svg
+webcore	11:3869	card1 window frame	https://www.figma.com/api/mcp/asset/3443bd7b-3d56-4e86-ad4c-1a285665071f/7b25c.svg	assets/svg/webcore_11-3869.svg
+webcore	11:3898	card1 highlight	https://www.figma.com/api/mcp/asset/3443bd7b-3d56-4e86-ad4c-1a285665071f/03299.svg	assets/svg/webcore_11-3898.svg
+webcore	11:3899	card1 highlight	https://www.figma.com/api/mcp/asset/3443bd7b-3d56-4e86-ad4c-1a285665071f/9413a.svg	assets/svg/webcore_11-3899.svg
+webcore	11:3900	card1 highlight	https://www.figma.com/api/mcp/asset/3443bd7b-3d56-4e86-ad4c-1a285665071f/c9cf7.svg	assets/svg/webcore_11-3900.svg
+webcore	11:3907	card1 photo bHDxZF	https://www.figma.com/api/mcp/asset/3443bd7b-3d56-4e86-ad4c-1a285665071f/1cfff.png	assets/img/webcore_11-3907.png
+webcore	11:3909	card1 photo Sk8mO6	https://www.figma.com/api/mcp/asset/3443bd7b-3d56-4e86-ad4c-1a285665071f/e4ba5.png	assets/img/webcore_11-3909.png
+webcore	11:3911	card1 photo qc0Jyj	https://www.figma.com/api/mcp/asset/3443bd7b-3d56-4e86-ad4c-1a285665071f/14dd5.png	assets/img/webcore_11-3911.png
+webcore	11:3913	card1 photo 83woL6	https://www.figma.com/api/mcp/asset/3443bd7b-3d56-4e86-ad4c-1a285665071f/0af94.png	assets/img/webcore_11-3913.png
+webcore	11:3797	radar window frame	https://www.figma.com/api/mcp/asset/6dda4cde-ee87-45fa-bf69-18ba4bae6454/1e916.svg	assets/svg/webcore_11-3797.svg
+webcore	11:3814	radar ring 1	https://www.figma.com/api/mcp/asset/6dda4cde-ee87-45fa-bf69-18ba4bae6454/453ae.svg	assets/svg/webcore_11-3814.svg
+webcore	11:3827	radar ring 2	https://www.figma.com/api/mcp/asset/6dda4cde-ee87-45fa-bf69-18ba4bae6454/d3fa8.svg	assets/svg/webcore_11-3827.svg
+webcore	11:3840	radar ring 3	https://www.figma.com/api/mcp/asset/6dda4cde-ee87-45fa-bf69-18ba4bae6454/b16fd.svg	assets/svg/webcore_11-3840.svg
+webcore	11:3853	radar ring 4	https://www.figma.com/api/mcp/asset/6dda4cde-ee87-45fa-bf69-18ba4bae6454/d5a44.svg	assets/svg/webcore_11-3853.svg
+webcore	11:3866	radar polygon	https://www.figma.com/api/mcp/asset/6dda4cde-ee87-45fa-bf69-18ba4bae6454/1036f.svg	assets/svg/webcore_11-3866.svg
+webcore	11:3790	tag3 window	https://www.figma.com/api/mcp/asset/1ec38d47-0646-447f-8c9e-e027b469f3b1/0e63a.svg	assets/svg/webcore_11-3790.svg
+webcore	11:3915	tag4 window	https://www.figma.com/api/mcp/asset/626af320-2825-41a9-b8d9-9c405ac64a6b/5acc0.svg	assets/svg/webcore_11-3915.svg
+webcore	11:3784	tag5 window	https://www.figma.com/api/mcp/asset/bd8158f0-d7f1-4a98-b892-1d406f4e341e/24cf8.svg	assets/svg/webcore_11-3784.svg
+grunge	11:3469	card1 title "Grunge Web" (Cracked Bold outlined; Figma SVG export, parent bg rects + group filter removed; place at 941.268,397.901 size 511x93)	download_assets export (2026-11-22)	assets/svg/grunge_11-3469-title.svg
+hero	39:210	scroll cue line (gradient stroke + drop shadow; export with frame bg removed)	figma export 2026-11-24	assets/svg/hero_39-210.svg
