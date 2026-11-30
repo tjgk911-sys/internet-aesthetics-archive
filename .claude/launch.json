@@ -4,7 +4,10 @@
     {
       "name": "archive-static",
       "runtimeExecutable": "/bin/sh",
-      "runtimeArgs": ["-c", "cd /private/tmp/claude-501/-Users-tjgk-Desktop---------2-2-----------/a7018008-27e5-400b-9ab8-1d9f8723017a/scratchpad/site && exec python3 -m http.server ${PORT:-5173} --bind 127.0.0.1"],
+      "runtimeArgs": [
+        "-c",
+        "cd /private/tmp/claude-501/-Users-eraii-Desktop---------2-2-----------/12e89e95-d315-48a5-b7ce-c8bb9a03ecdd/scratchpad/site && exec python3 -m http.server ${PORT:-5173} --bind 127.0.0.1"
+      ],
       "port": 5173
     }
   ]

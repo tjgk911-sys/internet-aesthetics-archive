@@ -1,2 +1,4 @@
 .DS_Store
 .claude/settings.local.json
+# Gemini API key (search view) — keep out of git
+js/gemini-config.js

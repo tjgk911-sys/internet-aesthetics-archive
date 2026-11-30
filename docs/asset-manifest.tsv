@@ -171,3 +171,16 @@ outro	53:44	Webcore_img5	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-
 outro	53:7	top button (frame export: box, stroke, shadows, arrow 53:8)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/72cc1.svg	assets/svg/outro_53-7.svg
 outro-large	53:36	Frutiger_img6 enlarged view (1600px from assets/source/outro_53-36.png)	derived	assets/img/outro_53-36_large.png
 outro-large	53:37	Frutiger_img7 enlarged view (1600px from assets/source/outro_53-37.png)	derived	assets/img/outro_53-37_large.png
+style	88:211	Vaporwave style card title, shadow layer (style detail view, Figma frame Vaporwave 88:145)	https://www.figma.com/api/mcp/asset/922329d9-48ef-4d9c-92ac-e34e64cc4d04/db182.svg	assets/svg/style_88-211.svg
+style	88:216	Vaporwave style card title, front layer opacity .47 (style detail view)	https://www.figma.com/api/mcp/asset/922329d9-48ef-4d9c-92ac-e34e64cc4d04/2a87c.svg	assets/svg/style_88-216.svg
+style	88:139	Y2K style card title image (identical file reused, imageHash 7cf56f5a)	same as 11:3636	assets/img/y2k_11-3636.png
+style	88:300	Frutiger Aero style card title image (identical file reused, imageHash 7be6216b)	same as 11:4134	assets/img/frutiger_11-4134.png
+style	73:1754	Grunge style card title text (Cracked Bold 109.9) -> D4 outlined title SVG scaled x0.854	same as 11:3469	assets/svg/grunge_11-3469-title.svg
+search	54:47	Desktop-6 Sky (identical file reused, same as hero 11:3454)	https://www.figma.com/api/mcp/asset/944aadf0-59a5-4010-ba4a-da18b3054743/44254.png	assets/img/hero_11-3454.png
+search	54:48	빈티지 베이지 데스크톱 세트 (computer photo, FILL)	https://www.figma.com/api/mcp/asset/944aadf0-59a5-4010-ba4a-da18b3054743/ccf83.png	assets/img/search_54-48.png
+search	54:49	Group 36: green + upload button (hard-light)	https://www.figma.com/api/mcp/asset/944aadf0-59a5-4010-ba4a-da18b3054743/ecf08.svg	assets/svg/search_54-49.svg
+search	54:54	Frame 2: back button (frame export, rotated -90 in CSS)	https://www.figma.com/api/mcp/asset/944aadf0-59a5-4010-ba4a-da18b3054743/756d8.svg	assets/svg/search_54-54.svg
+search	102:27	radar ring 1 (outer)	https://www.figma.com/api/mcp/asset/944aadf0-59a5-4010-ba4a-da18b3054743/91632.svg	assets/svg/search_102-27.svg
+search	102:40	radar ring 2	https://www.figma.com/api/mcp/asset/944aadf0-59a5-4010-ba4a-da18b3054743/0e8bd.svg	assets/svg/search_102-40.svg
+search	102:53	radar ring 3	https://www.figma.com/api/mcp/asset/944aadf0-59a5-4010-ba4a-da18b3054743/efb02.svg	assets/svg/search_102-53.svg
+search	102:66	radar ring 4 (inner)	https://www.figma.com/api/mcp/asset/944aadf0-59a5-4010-ba4a-da18b3054743/90c9c.svg	assets/svg/search_102-66.svg

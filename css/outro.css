@@ -51,7 +51,7 @@
 }
 .outro-search {
   background: #ffffff;
-  cursor: default;                     /* no page yet: design element only */
+  cursor: pointer;                     /* opens the Desktop - 6 search view (js/search.js, css/search.css) */
 }
 .outro-top { cursor: pointer; }
 .outro-top:focus { outline: none; }
@@ -78,22 +78,30 @@
   outline: calc(2 * var(--u)) solid #4f60aa;
   outline-offset: calc(2 * var(--u));
 }
-.outro-thumb.is-open { visibility: hidden; }   /* the picture is shown in the centre */
+/* selected thumbnail while its detail view is open: lifted 23 px like the
+   Figma style frames (y 888 -> 865), only in y — the stacking order of the
+   strip stays as it is (not brought to the front). .is-peek = hovered while a
+   view is open (the dialog covers the strip, so js/outro.js sets it). */
+.outro-thumb.is-active > .fx { transform: translateY(calc(-23 * var(--u))); }
+.outro-thumb.is-peek:not(.is-active) > .fx { transform: translateY(calc(-14 * var(--u))); }
 @media (prefers-reduced-motion: reduce) {
   .outro-thumb > .fx { transition: none; }
 }
 
-/* enlarged view (built by js/outro.js) */
+/* enlarged view (built by js/outro.js). No white veil: the Figma style frames
+   keep the Desktop - 7 screen as it is (sky .3, strip, Search, Top). The veil
+   element stays as the transparent "click outside to close" area. */
 .outro-lightbox {
   position: fixed;
   inset: 0;
   z-index: 100;
   cursor: zoom-out;
 }
+.outro-lightbox.is-peeking { cursor: pointer; }
 .outro-lightbox-veil {
   position: absolute;
   inset: 0;
-  background: rgba(255, 255, 255, 0.62);
+  background: transparent;
 }
 .outro-lightbox-img {
   position: fixed;
@@ -108,4 +116,69 @@
   position: absolute;
   width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* ---------------------------------------------------------------------------
+   Style detail (Figma frames Grunge / Y2K / Vaporwave / Frutiger Aero / Webcore)
+   Left: style card = dot inside the picture's top-left corner, leader line,
+   title card. Right: description card = dot near the picture's right edge,
+   leader line, text box. Geometry is set by js/outro.js in design px (--u);
+   these are the Figma looks:
+   - title group: drop shadow 0 0 5.6 #727272 .85 (CSS drop-shadow blur = r/2)
+     line 4, dot 15 (own shadow 6.3), card border 2 INSIDE, fill #fff (Figma .8),
+     inner shadow 0 0 11.8
+   - description group: drop shadow 0 0 6.88 #727272, line 2.93, dot 10.97
+     (shadow 4.61), box border 1.46 / 2 INSIDE, fill #fff (Figma .8), inner shadow
+     8.63 / 11.8, text Pretendard SemiBold 20.97 black
+   ------------------------------------------------------------------------- */
+.sd-group { position: absolute; pointer-events: none; }
+.sd-group > * { position: absolute; }
+.sd-title { filter: drop-shadow(0 0 calc(2.8 * var(--u)) rgba(114, 114, 114, 0.85)); }
+.sd-desc  { filter: drop-shadow(0 0 calc(3.44 * var(--u)) rgba(114, 114, 114, 1)); }
+.sd-line { left: 0; top: 0; overflow: visible; }
+.sd-line path { fill: none; stroke: var(--sd-c); stroke-linejoin: round; }
+.sd-dot { border-radius: 50%; background: var(--sd-c); }
+.sd-title .sd-dot { filter: drop-shadow(0 0 calc(3.15 * var(--u)) #727272); }
+.sd-desc  .sd-dot { filter: drop-shadow(0 0 calc(2.305 * var(--u)) #727272); }
+.sd-card {
+  box-sizing: border-box;
+  background: #ffffff;                /* Figma #fff 80% -> solid white (request 2026-11-30) */
+  border: calc(2 * var(--u)) solid var(--sd-c);
+  box-shadow: inset 0 0 calc(11.8 * var(--u)) var(--sd-in);
+}
+.sd-card > * { position: absolute; display: block; max-width: none; }
+.sd-box {
+  margin: 0;
+  box-sizing: border-box;
+  background: #ffffff;                /* Figma #fff 80% -> solid white (request 2026-11-30) */
+  border: calc(var(--sd-bw) * var(--u)) solid var(--sd-c);
+  box-shadow: inset 0 0 calc(var(--sd-ib) * var(--u)) var(--sd-in);
+  padding: calc(27 * var(--u)) calc(26 * var(--u)) calc(27 * var(--u)) calc(24 * var(--u));
+  font-family: "Pretendard Variable", Pretendard, sans-serif;
+  font-weight: 600;
+  font-size: calc(20.966 * var(--u));
+  line-height: calc(25 * var(--u));
+  color: #000000;
+  white-space: nowrap;
+  font-synthesis: none;
+}
+.sd-box > span { display: block; }
+
+/* Figma colours per style (stroke / line / dot, inner shadow, box border + inner blur) */
+.outro-lightbox[data-style="grunge"]    { --sd-c: #261506; --sd-in: #a59c91; --sd-bw: 1.46; --sd-ib: 8.63; }
+.outro-lightbox[data-style="y2k"]       { --sd-c: #727272; --sd-in: #808590; --sd-bw: 1.46; --sd-ib: 8.63; }
+.outro-lightbox[data-style="vaporwave"] { --sd-c: #ff7de3; --sd-in: #da4ebb; --sd-bw: 1.46; --sd-ib: 8.63; }
+.outro-lightbox[data-style="frutiger"]  { --sd-c: #169adf; --sd-in: #007ad0; --sd-bw: 2;    --sd-ib: 11.8; }
+.outro-lightbox[data-style="webcore"]   { --sd-c: #050895; --sd-in: #86b2ff; --sd-bw: 2;    --sd-ib: 11.8; }
+
+/* title contents (card-relative Figma px) */
+.sd-y2k-title { filter: drop-shadow(0 calc(1.44 * var(--u)) calc(2.875 * var(--u)) rgba(0, 0, 0, 0.25)); }
+.sd-webcore-title {
+  font-family: "NeoDunggeunmo Pro", monospace;
+  font-size: calc(104.31 * var(--u));
+  line-height: calc(104 * var(--u));
+  color: #040695;
+  text-shadow: calc(2.89 * var(--u)) calc(2.89 * var(--u)) calc(1.16 * var(--u)) rgba(0, 0, 0, 0.25);
+  white-space: nowrap;
+  font-synthesis: none;
 }

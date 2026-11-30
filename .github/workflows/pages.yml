@@ -1,0 +1,46 @@
+# Deploys the static site to GitHub Pages on every push to main.
+# js/gemini-config.js is not in the repo (.gitignore): it is written here from
+# the repository secret GEMINI_API_KEY, so the key is not in the source or the
+# git history. It is still readable by visitors of the live site (static site),
+# so restrict the key to this site's address in Google AI Studio / Cloud console.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write Gemini config from secret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          printf 'window.GEMINI_API_KEY = %s;\n' "$(python3 -c 'import json,os;print(json.dumps(os.environ.get("GEMINI_API_KEY","")))')" > js/gemini-config.js
+      - name: Collect site files
+        run: |
+          mkdir -p _site
+          cp -R index.html css js assets _site/
+          rm -rf _site/assets/source
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -22,6 +22,10 @@ for row in csv.DictReader(open(os.path.join(ROOT, "docs/asset-manifest.tsv"), en
     elif row["section"] == "outro-large":   # bigger copy for the enlarged view only
         large[row["node"]] = row["file"]
 
+# style detail view (js/outro.js ④): one description per thumbnail, lines joined by "|"
+DESC = json.load(open(os.path.join(ROOT, "tools/outro-descriptions.json"), encoding="utf-8"))
+STYLE = {"Grunge": "grunge", "Y2K": "y2k", "Vaporwave": "vaporwave", "Frutiger": "frutiger", "Webcore": "webcore"}
+
 def f(v):
     s = f"{v:.2f}".rstrip("0").rstrip(".")
     return "0" if s in ("-0", "") else s
@@ -46,7 +50,7 @@ sky = L["sky"]
 out.append(f'<div class="n r outro-sky" data-node="{sky["i"]}" data-name="Sky" style="{box(0, 0, 1920, 4526, "opacity:" + f(sky["op"]))}">'
            f'<img class="fill" src="{files[sky["i"]]}" alt="" decoding="async" loading="lazy"></div>')
 
-# --- Search button (design element only: no page yet -> no action)
+# --- Search button -> opens the Desktop - 6 search view (js/search.js)
 s = L["search"]
 x, y, w, h = s["b"]
 # Figma stroke INSIDE 0.81 = inset ring; inner shadow 10.2 and drop shadow 0 2 3.7
@@ -69,7 +73,7 @@ ix, iy, iw, ih = ic["b"]
 icon = (f'<span class="n r" data-node="{ic["i"]}" style="{box(ix, iy, iw, ih)}">'
         f'{bgcrop(files[ic["i"]], *ic["crop"])}</span>')
 out.append(f'<button type="button" class="n outro-btn outro-search" data-node="{s["i"]}" data-name="Search" '
-           f'aria-label="Search (준비 중)" aria-disabled="true" style="{box(x, y, w, h, shadow)}">{text}{icon}</button>')
+           f'aria-label="Search — 이미지로 미학 스타일 찾기" aria-haspopup="dialog" style="{box(x, y, w, h, shadow)}">{text}{icon}</button>')
 
 # --- Image strip (anchored to the section bottom, see css/outro.css)
 st = L["strip"]
@@ -84,8 +88,10 @@ for nid, name, ix, iw, mode, alpha in st["items"]:
     # thumbnail = keyboard / pointer target of the enlarged view (js/outro.js):
     # data-full = image shown in the centre, data-shadow = its drop-shadow alpha
     label = html.escape(name.replace("_img", " 이미지 ") + " 크게 보기")
+    desc = html.escape("|".join(DESC[nid]))
     items.append(f'<div class="n r outro-thumb" data-node="{nid}" data-name="{html.escape(name)}" role="button" tabindex="0" '
                  f'aria-label="{label}" data-full="{large.get(nid, files[nid])}" data-shadow="{alpha}" '
+                 f'data-style="{STYLE[name.split("_")[0]]}" data-desc="{desc}" '
                  f'style="{box(ix, 0, iw, st["h"])}"><div class="fx" style="{filt}">{inner}</div></div>')
 out.append(f'<div class="n g outro-strip" data-name="strip" style="{box(0, st["y"], 1920, st["h"])}">' + "".join(items) + "</div>")
 
