@@ -1,0 +1,63 @@
+{
+  "_source": "use_figma read of Desktop - 7 (53:2, 1920x1158), 2026-11-24. Coordinates in Figma design px relative to the frame. fx = [kind, ox, oy, radius, spread, color]; crop = Figma CROP imageTransform [a, tx, d, ty]; mode CROP = identity crop (stretch to box), FILL = cover.",
+  "frame": { "i": "53:2", "w": 1920, "h": 1158, "fill": "#ffffff" },
+  "sky": { "i": "53:3", "n": "Sky", "b": [0, 0, 1920, 1158], "op": 0.3, "crop": [1, 0, 0.256, 0], "same_as": "11:3454" },
+  "search": {
+    "i": "53:4", "n": "Search", "b": [58, 51, 252.123, 74.905],
+    "fill": "#ffffff", "stroke": ["#000000", 0.807692, "INSIDE"],
+    "fx": [["IS", 0, 0, 10.2, 0, "rgba(140,181,223,1)"], ["DS", 0, 2, 3.7, 0, "rgba(0,0,0,0.3)"]],
+    "text": {
+      "i": "53:5", "b": [28.269, 8.952, 134, 57], "txt": "Search",
+      "font": ["Anton", "Regular"], "fs": 48.1883, "lh": 56.6921, "ls": 0, "al": "C", "color": "#ffffff",
+      "stroke": ["#000000", 0.566921, "OUTSIDE"],
+      "fx": [["DS", 0, 2, 3.7, 0, "rgba(0,0,0,0.3)"], ["IS", 0, 0, 3.7, 0, "rgba(140,181,223,1)"]]
+    },
+    "icon": { "i": "53:6", "n": "old computer monitor image for aesthetic edit 1", "b": [180.038, 8.885, 54.316, 57.135], "crop": [0.711, 0.182, 0.999, 0] }
+  },
+  "top": {
+    "i": "53:7", "n": "top", "b": [1787, 1044, 62.615, 61.615],
+    "svg_bleed": [3.7, 1.7, 70.0154, 69.0154],
+    "_note": "exported as one SVG (box, stroke, inner+drop shadow, arrow 53:8 rotated 180)"
+  },
+  "strip": {
+    "y": 888, "h": 107, "shadow": ["DS", -3, 1, 4.3, 0],
+    "items": [
+      ["53:9",  "Grunge_img1",    127,  94,  "CROP", 0.27],
+      ["53:10", "Grunge_img2",    162,  190, "CROP", 0.27],
+      ["53:11", "Grunge_img3",    196,  142, "CROP", 0.27],
+      ["53:12", "Grunge_img4",    233,  148, "CROP", 0.27],
+      ["53:13", "Grunge_img5",    275,  161, "FILL", 0.27],
+      ["53:14", "Grunge_img6",    316,  161, "FILL", 0.27],
+      ["53:15", "Grunge_img7",    358,  161, "FILL", 0.27],
+      ["53:16", "Grunge_img8",    400,  161, "FILL", 0.17],
+      ["53:17", "Y2K_img1",       444,  108, "CROP", 0.25],
+      ["53:18", "Y2K_img2",       486,  159, "CROP", 0.25],
+      ["53:19", "Y2K_img3",       528,  107, "CROP", 0.25],
+      ["53:20", "Y2K_img4",       570,  75,  "FILL", 0.25],
+      ["53:21", "Y2K_img5",       612,  152, "FILL", 0.25],
+      ["53:22", "Y2K_img6",       652,  85,  "FILL", 0.25],
+      ["53:23", "Y2K_img7",       694,  293, "CROP", 0.25],
+      ["53:24", "Vaporwave_img1", 745,  107, "CROP", 0.25],
+      ["53:25", "Vaporwave_img2", 791,  166, "CROP", 0.25],
+      ["53:26", "Vaporwave_img3", 841,  80,  "CROP", 0.25],
+      ["53:27", "Vaporwave_img4", 885,  107, "FILL", 0.25],
+      ["53:28", "Vaporwave_img5", 927,  71,  "FILL", 0.25],
+      ["53:29", "Vaporwave_img6", 972,  151, "FILL", 0.25],
+      ["53:30", "Vaporwave_img7", 1013, 136, "FILL", 0.25],
+      ["53:31", "Frutiger_img1",  1061, 143, "CROP", 0.25],
+      ["53:32", "Frutiger_img2",  1106, 152, "CROP", 0.25],
+      ["53:33", "Frutiger_img3",  1152, 73,  "CROP", 0.25],
+      ["53:34", "Frutiger_img4",  1194, 150, "FILL", 0.25],
+      ["53:35", "Frutiger_img5",  1240, 134, "FILL", 0.25],
+      ["53:36", "Frutiger_img6",  1289, 145, "FILL", 0.25],
+      ["53:37", "Frutiger_img7",  1334, 133, [0.839, 0.162, 1, 0], 0.25],
+      ["53:38", "Webcore_img1",   1381, 60,  "FILL", 0.25],
+      ["53:39", "Webcore_img2",   1423, 107, "CROP", 0.25],
+      ["53:40", "Webcore_img3",   1465, 170, "CROP", 0.25],
+      ["53:41", "Webcore_img4",   1506, 172, "CROP", 0.25],
+      ["53:42", "Webcore_img5",   1551, 190, "CROP", 0.25],
+      ["53:43", "Webcore_img7",   1599, 190, "FILL", 0.25],
+      ["53:44", "Webcore_img5",   1642, 151, "FILL", 0.25]
+    ]
+  }
+}

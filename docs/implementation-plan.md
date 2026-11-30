@@ -2,7 +2,7 @@
 
 - Figma: `OUhmBten9RaqlYjMp1aYum` / 페이지 `Main` · **Desktop - 1** (11:3453, 1920×1158) → **Desktop - 4** (11:3456, 1920×5776)
 - 최종 조회: 2026-11-22 (get_metadata · get_design_context · download_assets · use_figma 읽기 전용)
-- 상태: **계획 확정 단계 — 웹사이트 코드 미작성, 에셋 미다운로드**
+- 상태: Desktop - 1 → 4 구현·검증 완료(§6-1), **Desktop - 7 Outro 추가 완료(§6-2, 2026-11-24)**. (최초 작성 시점: 계획 확정 단계)
 - 함께 보는 파일: [`asset-manifest.tsv`](asset-manifest.tsv) — 129개 에셋의 노드 ID · 역할 · 다운로드 URL
 
 ### 핵심 원칙
@@ -287,6 +287,122 @@
   `<img>`+`.clip` 대신 `.bgcrop` 배경 이미지로 변경(background-size 1/a·1/d, position tx/(1−a)·ty/(1−d)) → 잘라내기 자체가 필요 없음.
   Chrome·WebKit 모두 띠 폭 76 + 글로우 확인, 전환 끝 히어로 바닥 = 띠 시작, 모든 요소 Figma 상태로 끝
 - ⏭ 다음: 실제 기기(MacBook·iMac Safari)에서 체감 속도·타이밍, Inner shadow(SVG 필터) 표시 확인
+
+## 6-2. Desktop - 7 → Outro 섹션 (2026-11-24, 새 노트북에서 이어서 작업)
+
+Figma **Desktop - 7** (53:2, 1920×1158)을 타임라인 다음 `#outro` 섹션으로 추가. 히어로 전환(넓은 하늘 → 띠)을 거꾸로 재생하는 구성.
+
+### 작업 전 정리
+- iCloud 미다운로드(dataless) 파일 8개 → 전부 로컬로 받음 (폰트 원본 · `embed_fonts.py` · `font-check.js`)
+- Git 저장소 생성 + 기준 커밋 `17edf44` / 태그 **`baseline-d1-d4`** (Desktop-1 → 4 원본 상태. 되돌리기: `git checkout baseline-d1-d4 -- <파일>`)
+- `.claude/launch.json`: 이전 Mac의 임시 폴더 경로 → 이 노트북의 세션 임시 폴더(`scratchpad/site`, 프로젝트 사본)를 서빙.
+  macOS 보호 폴더(Desktop)에서는 미리보기 서버(python)가 파일을 읽지 못해(`Operation not permitted`) 사본을 rsync해서 씀 — 이전 Mac과 같은 방식.
+  세션이 바뀌면 경로를 다시 맞춰야 함. 사이트 자체는 `index.html`을 직접 열어도 동작(file://)
+- Figma Desktop - 1 / 4 재확인: 최상위 노드 58개가 `figma-layout.json`과 일치 (연도·안내선 좌표 차이는 회전 노드 표기 차이)
+
+### 에셋 (매니페스트 `outro` 행 39개 추가, 기존 행은 그대로)
+- 모든 래스터를 Figma `imageHash`(= 파일 SHA-1)로 검증
+- **재사용 22개**: Sky = `hero_11-3454.png`(같은 파일), 이미지 띠 37장 중 21장이 기존 카드·사진 파일과 바이트 단위로 동일 → 새로 저장하지 않고 기존 파일 참조
+- **새 파일 19개**: 띠 사진 16장 + Search 모니터 아이콘 + Top 버튼 SVG(`assets/svg/outro_53-7.svg`, 박스·테두리·그림자·화살표 포함 프레임 내보내기) + Frutiger_img6/7 표시용
+- **Frutiger_img6 · img7 원본 보존**: `assets/source/outro_53-36.png`(3800×2800, 12.8MB) · `outro_53-37.png`(4000×2700, 13.6MB) — 해시 = Figma 원본, 덮어쓰지 않음.
+  화면용 축소본 `assets/img/outro_53-36.png`(800×589, 0.66MB) · `outro_53-37.png`(800×540, 0.58MB). 표시 크기는 약 145×107(4K·레티나에서도 최대 약 634px) → 800px이면 충분
+- 텍스트 "Search"는 이미 내장된 Anton 사용 (새 폰트 없음)
+
+### 변경·추가한 파일
+| 파일 | 내용 |
+|---|---|
+| `index.html` | **추가만** (삭제·수정 0줄): `css/outro.css` 링크, `#ishadow-s` 필터, `<section id="outro">` + `STATIC:OUTRO` 마커, `js/outro.js` 스크립트 |
+| `css/outro.css` (새) | Outro 높이 맞춤, 하단 고정 요소, Search 글자 외곽선·inner shadow, 버튼 리셋 |
+| `js/outro.js` (새) | Outro 높이 변수, 전환 ScrollTrigger 1개(별도 블록), Top 버튼 |
+| `tools/build_outro.py` (새) | `figma-layout-outro.json` → `STATIC:OUTRO` 마크업 생성 (기존 `build_static.py`는 수정하지 않음) |
+| `tools/figma-layout-outro.json` (새) | use_figma로 읽은 Desktop - 7 좌표·효과·크롭값 |
+| `docs/asset-manifest.tsv` | `outro` 행 39개 추가 |
+| `.claude/launch.json` | 미리보기 서버 경로 |
+| 변경 없음 | `css/base.css`, `css/fonts.css`, `js/scale.js`, `js/interactions.js`, `tools/build_static.py`, 기존 에셋 전부 |
+
+두 생성기를 다시 돌려도 `index.html`이 바이트 단위로 같음을 확인 (`build_static.py` → `build_outro.py` 순서).
+
+### 레이아웃 (Figma 좌표 그대로, `calc(N * var(--u))`)
+| 요소 | 구현 |
+|---|---|
+| Sky 53:3 | 히어로와 같은 이미지·매핑(박스 1920×4526, CROP d 0.256), 불투명도 0.3 |
+| Search 53:4 | `<button aria-disabled="true">`, 클릭 동작 없음(검색 페이지 디자인 전). 흰 박스 + `box-shadow`로 테두리 0.81 INSIDE · inner shadow 10.2 #8CB5DF · 드롭섀도 0 2 3.7 |
+| "Search" 53:5 | Anton 48.19 / 56.69, 외곽선 0.57 OUTSIDE(= 가운데 1.13 + `paint-order`), 텍스트 그림자, inner shadow 3.7(`::after` + `#ishadow-s`). 위로 1px 그려져 +1 보정(히어로 타이틀과 같은 Anton 보정) |
+| 모니터 53:6 | `.bgcrop` (CROP a 0.711, tx 0.182) |
+| 이미지 띠 53:9–44 | 36장, y 888 · 높이 107, 겹침 순서 = Figma 순서. FILL → `cover`, CROP(변환 없음) → `fill`, Frutiger_img7은 CROP(a 0.839, tx 0.162) → `.bgcrop`. 그림자 `drop-shadow(-3 1 2.15)`(blur = r/2 규칙) |
+| Top 53:7 | `<button aria-label="맨 위로 이동">` 안에 프레임 SVG(번짐 영역 −3.7, −1.7) |
+
+**높이 맞춤**: `--outro-h` = 창 높이(디자인 px, 최소 820). 히어로와 달리 **1158 상한 없음** — 페이지 끝에서 고정되므로 창보다 짧으면 전환 끝까지 스크롤할 수 없음. Search는 위에서의 거리(51), 이미지 띠·Top 버튼은 아래에서의 거리(163 · 52.4)를 유지.
+
+**이음새 처리**: 하늘 PNG의 **마지막 픽셀 행이 완전히 투명**(알파 0)이라, 타임라인 띠 맨 아래에 약 2px 흰 줄이 있었음(이전에는 페이지 끝이라 안 보였음). Outro를 타임라인 끝에 **4 디자인px 겹치고**(`margin-top: −4u`, 그 아래는 띠의 흰 줄과 흰 배경뿐) 반전 기준선을 같은 4px만큼 올림 → 흰 줄 제거, 이음새 위아래 밝기 대칭·연속(열 평균 170→170/255), 글로우 차이 1.5/255 이하.
+
+### 인터랙션 (`js/outro.js`, 기존 `interactions.js`와 별도 블록, 트리거 1개 추가 → 총 189개)
+- 트리거: `#outro` `top top`, 고정(pin), 길이 = 창 높이 × 1.3, scrub 0.6. 끝 = 페이지 최대 스크롤(모든 해상도에서 확인)
+- 진입(고정 전): Outro 하늘이 타임라인 띠 열(x 699–775)과 같은 매핑으로 이어지고, 반전 브리지와 글로우 열이 띠를 그대로 연장
+- 진행률(타임라인 시간 기준, 전체 약 1.28)
+  - 0 → 0.15: 반전 브리지 페이드아웃 (이때 이음새는 이미 화면 위로 지나감)
+  - 0.1 → 0.8: `clip-path`로 열 → 전체 화면, 이미지 매핑을 띠 → Figma 원래 매핑으로 (`power2.inOut`), 불투명도 **0.8 → 0.3**
+  - 0.1 → 0.45: 글로우(0 0 70.7 rgba(161,193,227,.536)) **1 → 0**
+  - 0.8: Search 등장(y −18 → 0, 투명도) → 0.86–1.18: 이미지 띠 36장 왼쪽부터 순서대로(y 28 → 0) → 1.1: Top 버튼 → 잠깐 유지
+- 역방향: scrub이라 위로 올리면 같은 프레임을 거꾸로 재생
+- Top 버튼: GSAP로 맨 위까지 부드럽게 스크롤(1–2.4초, `power3.inOut`, 휠·터치·키 입력 시 중단). `js/vendor`에 ScrollToPlugin이 없어 직접 트윈. reduced-motion이면 즉시 이동
+- `prefers-reduced-motion: reduce`: 트리거를 만들지 않음 → Figma 정적 화면(전환·등장 없음)
+
+### 검증 (헤드리스 Chrome, CDP로 스크롤·캡처·DOM 측정)
+- **최종 화면 vs Figma Desktop - 7 (1920×1158)**: 평균 오차 0.97/255 — 하늘 0.56, Search 4.2, 이미지 띠 4.3, Top 6.7(SVG 안티앨리어싱). reduced-motion 정적 화면 0.97
+  - Search 보정 2건 (측정 근거): Figma는 박스 inner shadow를 테두리 **위에** 그림(테두리 밝기 117 vs 59/255) → 그림자 순서 변경. 48px 글자의 inner shadow는 σ 0.6–2.5 비교 결과 **σ 1.2**가 가장 가까움(오차 7.5 vs r/2 = 1.85일 때 9.0)
+- **정방향 Desktop-1 → 4 → 7**: 이음새 통과, 열 → 전체 하늘 확장, 등장 순서 확인 (1920 프레임 8장, 대표 6장: [`outro-transition-1920.png`](outro-transition-1920.png))
+- **역방향**: 11개 위치에서 내려갈 때와 올라올 때 Outro 요소 484개 상태(위치·크기·투명도·clip) 차이 **0**
+- **Top 버튼**: 페이지 끝(9228px) → 0까지 1.68초, 도착 후 히어로 타이틀·SCROLL 투명도 1, 하늘 clip 원래대로. Search 클릭 시 아무 동작 없음(스크롤·주소 변화 없음)
+- **해상도**: 1512×860 · 1920×1080 · 2560×1300 · 1920×1300 — 가로 넘침 0, 전환 끝 = 최대 스크롤, Search 위 51 · 왼쪽 58, 이미지 띠 아래 간격 163, Top 아래 52.4 · 오른쪽 70.4 (디자인 px, Figma와 동일)
+- **기존 Desktop-1 → 4 비교** (백업본과 새 버전을 file://로 같은 25개 위치에서 비교, 노드 7,550개 상태):
+  - 히어로 ~ 타임라인 끝 부근까지 차이 0 (히어로 둥둥 효과 같은 시간 기반 반복 모션 제외, 빛 번짐 패럴랙스 0.01px 미만 잡음)
+  - 예상했던 차이 1곳: 예전에는 페이지 끝이라 `clamp()`로 압축되던 Webcore 사진(11:3912)이, 이제 아래에 Outro가 있어 정상 구간에서 등장 → 지나가는 도중 투명도 0.93 vs 0.90. **최종 상태는 같음**
+  - 타임라인 끝까지 내렸을 때: 노드 298개 모두 이전과 같은 Figma 상태 (예외: 계속 스크롤되면서 패럴랙스가 이어지는 W-Vector 빛 번짐 원, 화면 밖 히어로 반복 모션)
+- 콘솔 오류 0, 깨진 이미지 0
+
+### 남은 일 / 참고
+- Search 버튼: 검색 페이지 디자인이 나오면 `js/outro.js`에 이동 동작 추가, `aria-disabled` 제거
+- 실제 Safari(MacBook·iMac)에서 체감 속도와 inner shadow 확인 (이번 검증은 Chrome 기준)
+- Figma 레이어 이름 중복: `Webcore_img5`가 53:42와 53:44 두 곳에 있음(`img6` 없음). 코드는 노드 ID로 찾으므로 동작에는 영향 없음
+- 페이지가 Outro 고정 구간(창 높이 × 1.3)만큼 길어짐
+
+## 6-3. Outro 이미지 띠: 호버 + 중앙 확대 보기 (2026-11-24)
+
+하단 이미지 띠 36장에 마우스를 올리면 살짝 위로 올라가고, 클릭하면 화면 중앙에 크게 띄움. 확대된 이미지의 그림자는 원래 드롭섀도에서 **오프셋만 (x 0, y 0)** 으로 바꾼 값(블러 4.3 · 색·투명도 그대로).
+
+### 변경한 파일
+| 파일 | 내용 |
+|---|---|
+| `tools/build_outro.py` | 썸네일에 `class="outro-thumb"`, `role="button"`, `tabindex="0"`, `aria-label`(예: "Y2K 이미지 7 크게 보기"), `data-full`(확대용 이미지), `data-shadow`(그림자 투명도) 추가. 매니페스트 `outro-large` 행을 읽음 |
+| `index.html` | 생성기로 `STATIC:OUTRO` 블록만 다시 생성 (다른 부분 변경 없음) |
+| `css/outro.css` | 호버 들어올림, 키보드 포커스 표시, 확대 보기(배경막·이미지·숨김 닫기 버튼) 스타일 추가 |
+| `js/outro.js` | ④ 확대 보기 블록 추가 (기존 ①②③ 코드는 그대로) |
+| `assets/img/outro_53-36_large.png` · `outro_53-37_large.png` (새) | Frutiger_img6/7 확대 보기용 1600px (원본 `assets/source/`에서 생성, 2.4 / 2.2MB). 띠에는 기존 800px 사본 그대로 사용 |
+| `docs/asset-manifest.tsv` | `outro-large` 행 2개 추가 |
+
+### 구현
+- **호버**: 썸네일 안쪽 `.fx` 레이어(그림자 포함)를 `translateY(−14 디자인px)`, 0.28초. GSAP가 스크럽하는 바깥 요소의 transform(등장 효과)과 겹치지 않음. 겹침 순서는 Figma 그대로 유지(올린 이미지가 이웃 이미지 위로 오지 않음). 마우스가 있는 기기에서만(`hover: hover`), 키보드 포커스 시에도 같은 높이 + 파란 외곽선
+- **클릭 / Enter / Space → 확대**: 썸네일 위치(올라간 상태 그대로)에서 화면 중앙으로 0.55초(`power3.inOut`) 이동. 이미지는 **원본 비율 전체**로 표시하고, 창의 72% × 74% 안에 맞춤. 원본 픽셀의 2배를 넘겨 키우지 않음(예: 450×300 → 900×600)
+  - 이동 중 `object-fit: cover` → 썸네일 상자에서 원본 비율로 자연스럽게 바뀌고, 도착하면 전체 이미지
+  - 그림자: `drop-shadow(−3, 1, 2.15u, 항목 투명도)` → `(0, 0, 2.15u, 같은 투명도)`로 이동과 함께 트윈. 블러 = Figma 4.3의 절반(σ, 기존 규칙), 화면 배율(--u)에 맞춤
+  - 배경막: 흰색 62%가 페이드인. 원래 썸네일 자리는 비워 둠(이미지가 띠에서 빠져나온 느낌)
+- **닫기**: Esc · 아무 곳이나 클릭 · Enter/Space → 썸네일 자리로 되돌아가고 포커스도 썸네일로 돌아옴
+- 열려 있는 동안 페이지 스크롤(휠·터치·방향키·Space·PageUp/Down)을 막음. `overflow: hidden`은 쓰지 않음 — 스크롤바가 사라지면 `--u`(clientWidth 기준)가 바뀌어 레이아웃이 흔들리기 때문
+- 접근성: `role="dialog"` · `aria-modal` · 이미지 이름, 포커스를 대화상자 안(닫기 버튼)에 유지
+- 등장 전(투명도 1 미만)인 썸네일은 클릭해도 열리지 않음. 창 크기를 바꾸면 확대 이미지 위치·크기를 다시 계산
+- `prefers-reduced-motion: reduce`: 호버 전환·확대 이동 없이 즉시 표시/닫기
+
+### 테스트 (헤드리스 Chrome, 실제 마우스·키 입력 이벤트)
+- 호버(1920): Y2K_img7이 14px 올라가고 이웃 Vaporwave_img1은 그대로, 커서 pointer. 겹친 이미지는 보이는 부분에서만 반응
+- 클릭 → 확대: 화면 중앙 정렬(중심 오차 0px), 비율이 원본과 같음(2.719 = 2.719), 그림자 `drop-shadow(rgba(0,0,0,0.25) 0 0 2.15px)`, 배경막 1, 썸네일 숨김, 포커스 = 닫기 버튼
+- 열린 상태에서 휠 600 → 스크롤 위치 변화 없음 / Esc → 닫힘, 포커스는 썸네일로 / 배경 클릭 → 닫힘
+- 36장 전부 열고 닫기: 모두 열림, 원본 비율 유지, 화면 중앙(960, 540)
+- 키보드(Enter로 열기 → Space로 닫기): 1512×860 · 1920×1080 · 2560×1300 모두 통과. 그림자 블러가 배율에 맞음(1.69 / 2.15 / 2.87px), 호버 높이 11.0 / 14 / 18.7px(= 14u)
+  - Enter로 연 직후 같은 키 이벤트가 창 핸들러까지 올라가 바로 닫히던 버그 → 썸네일에서 `stopPropagation()`으로 수정
+- reduced-motion: 즉시 열림(250ms 시점에 이미 최종 크기), 닫기 정상
+- 회귀: Outro 역방향 비교 484개 상태 차이 0, Top 버튼 1.67초에 맨 위·히어로 복원 (이전과 동일)
+- 화면 예시: [`outro-lightbox-1920.png`](outro-lightbox-1920.png) (호버 → 이동 중 → 열림)
 
 ## 7. 검증 기준
 - 1920px 정적 상태가 Figma 스크린샷과 일치 (모든 에셋 위치·크기·그림자·외곽선)

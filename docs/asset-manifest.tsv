@@ -130,3 +130,44 @@ webcore	11:3915	tag4 window	https://www.figma.com/api/mcp/asset/626af320-2825-41
 webcore	11:3784	tag5 window	https://www.figma.com/api/mcp/asset/bd8158f0-d7f1-4a98-b892-1d406f4e341e/24cf8.svg	assets/svg/webcore_11-3784.svg
 grunge	11:3469	card1 title "Grunge Web" (Cracked Bold outlined; Figma SVG export, parent bg rects + group filter removed; place at 941.268,397.901 size 511x93)	download_assets export (2026-11-22)	assets/svg/grunge_11-3469-title.svg
 hero	39:210	scroll cue line (gradient stroke + drop shadow; export with frame bg removed)	figma export 2026-11-24	assets/svg/hero_39-210.svg
+outro	53:3	Sky (Desktop-7 background, same image as hero 11:3454) (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/44254.png	assets/img/hero_11-3454.png
+outro	53:6	Search button monitor icon	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/9c7d3.png	assets/img/outro_53-6.png
+outro	53:9	Grunge_img1 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/89f9d.png	assets/img/grunge_11-3482.png
+outro	53:10	Grunge_img2 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/4cf64.png	assets/img/grunge_11-3484.png
+outro	53:11	Grunge_img3 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/4153c.png	assets/img/grunge_11-3478.png
+outro	53:12	Grunge_img4 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/7cf55.png	assets/img/grunge_11-3480.png
+outro	53:13	Grunge_img5	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/726ad.png	assets/img/outro_53-13.png
+outro	53:14	Grunge_img6	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/53b68.png	assets/img/outro_53-14.png
+outro	53:15	Grunge_img7	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/41ace.png	assets/img/outro_53-15.png
+outro	53:16	Grunge_img8	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/c0098.png	assets/img/outro_53-16.png
+outro	53:17	Y2K_img1 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/3ba0e.png	assets/img/y2k_11-3641.png
+outro	53:18	Y2K_img2 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/3ac48.png	assets/img/y2k_11-3642.png
+outro	53:19	Y2K_img3 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/d2284.png	assets/img/y2k_11-3643.png
+outro	53:20	Y2K_img4	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/2f826.png	assets/img/outro_53-20.png
+outro	53:21	Y2K_img5	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/0d7ed.png	assets/img/outro_53-21.png
+outro	53:22	Y2K_img6	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/41777.png	assets/img/outro_53-22.png
+outro	53:23	Y2K_img7 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/28a66.png	assets/img/y2k_11-3639.png
+outro	53:24	Vaporwave_img1 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/956ea.png	assets/img/vaporwave_11-3765.jpg
+outro	53:25	Vaporwave_img2 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/86a0e.png	assets/img/vaporwave_11-3766.jpg
+outro	53:26	Vaporwave_img3 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/6aabe.png	assets/img/vaporwave_11-3768.png
+outro	53:27	Vaporwave_img4	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/c0050.png	assets/img/outro_53-27.png
+outro	53:28	Vaporwave_img5	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/78081.png	assets/img/outro_53-28.png
+outro	53:29	Vaporwave_img6	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/7181a.png	assets/img/outro_53-29.png
+outro	53:30	Vaporwave_img7	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/8b218.png	assets/img/outro_53-30.png
+outro	53:31	Frutiger_img1 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/b58b3.png	assets/img/frutiger_11-4119.png
+outro	53:32	Frutiger_img2 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/96c90.png	assets/img/frutiger_11-4133.png
+outro	53:33	Frutiger_img3 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/3e97f.png	assets/img/frutiger_11-4131.png
+outro	53:34	Frutiger_img4	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/620db.png	assets/img/outro_53-34.png
+outro	53:35	Frutiger_img5	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/24c12.png	assets/img/outro_53-35.png
+outro	53:36	Frutiger_img6 (display copy 800px; original assets/source/outro_53-36.png, sha1 = Figma imageHash)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/ebe9b.png	assets/img/outro_53-36.png
+outro	53:37	Frutiger_img7 (display copy 800px; original assets/source/outro_53-37.png, sha1 = Figma imageHash)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/7649f.png	assets/img/outro_53-37.png
+outro	53:38	Webcore_img1	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/2fb00.png	assets/img/outro_53-38.jpg
+outro	53:39	Webcore_img2 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/1cfff.png	assets/img/webcore_11-3907.png
+outro	53:40	Webcore_img3 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/e4ba5.png	assets/img/webcore_11-3909.png
+outro	53:41	Webcore_img4 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/14dd5.png	assets/img/webcore_11-3911.png
+outro	53:42	Webcore_img5 (identical file reused)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/0af94.png	assets/img/webcore_11-3913.png
+outro	53:43	Webcore_img7	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/7661d.png	assets/img/outro_53-43.png
+outro	53:44	Webcore_img5	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/d5aff.png	assets/img/outro_53-44.png
+outro	53:7	top button (frame export: box, stroke, shadows, arrow 53:8)	https://www.figma.com/api/mcp/asset/f14c4fdb-653e-46b3-817a-f49ac2f37fd7/72cc1.svg	assets/svg/outro_53-7.svg
+outro-large	53:36	Frutiger_img6 enlarged view (1600px from assets/source/outro_53-36.png)	derived	assets/img/outro_53-36_large.png
+outro-large	53:37	Frutiger_img7 enlarged view (1600px from assets/source/outro_53-37.png)	derived	assets/img/outro_53-37_large.png

@@ -1,0 +1,111 @@
+/* Outro — Figma Desktop - 7 (53:2). Uses the same design-px system as
+   css/base.css (.n boxes, calc(N * var(--u))); nothing in base.css is changed.
+
+   Height: like the hero, the 1158 frame is fitted to the window (design px,
+   at least 820). Unlike the hero there is no 1158 cap: the outro is pinned at
+   the page end, so it must be at least one window tall or the end of the
+   transition could not be scrolled to. --outro-h / --outro-dy are set by
+   js/outro.js; the fallbacks are the Figma frame. The Search button keeps its
+   distance from the top, the image strip and the Top button keep their
+   distance from the bottom (same rule as the hero scroll cue). */
+#outro {
+  height: calc(var(--outro-h, 1158) * var(--u));
+  background: #ffffff;                 /* Figma frame fill */
+  /* The sky PNG's last pixel row is fully transparent, so the timeline strip
+     ends in a ~2 px white line (unseen while it was the page end). The outro
+     overlaps the last 4 design px of the timeline (only that strip line and
+     white page there); the mirrored bridge in js/outro.js uses the same 4. */
+  margin-top: calc(-4 * var(--u));
+}
+#outro .outro-strip,
+#outro .outro-top { top: calc((var(--y) + var(--outro-dy, 0)) * var(--u)); }
+
+/* Search "S" outline: Figma stroke 0.57 OUTSIDE = 1.13 centred under the fill */
+.outro-stroke {
+  -webkit-text-stroke: calc(1.1338 * var(--u)) #000000;
+  paint-order: stroke fill;
+}
+/* Figma inner shadow 3.7 #8CB5DF on the stroked text: stroke-less copy on top,
+   filtered by #ishadow-s (same technique as .ishadow in base.css) */
+.ishadow-s::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+  color: inherit;
+  filter: url(#ishadow-s);
+  pointer-events: none;
+}
+
+/* buttons: a plain positioned box, all looks come from the Figma styles */
+.outro-btn {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  font: inherit;
+  color: inherit;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+.outro-search {
+  background: #ffffff;
+  cursor: default;                     /* no page yet: design element only */
+}
+.outro-top { cursor: pointer; }
+.outro-top:focus { outline: none; }
+.outro-btn:focus-visible {
+  outline: calc(2 * var(--u)) solid #4f60aa;
+  outline-offset: calc(3 * var(--u));
+}
+.outro-btn span, .outro-btn img { pointer-events: none; }
+
+/* strip glow column (created by js/outro.js while the strip widens) */
+.outro-glow { pointer-events: none; }
+
+/* image strip thumbnails: hover / keyboard focus lifts the picture a little.
+   The lift is on the inner .fx layer (shadow included), so it never touches
+   the transform GSAP scrubs on the .outro-thumb element (entrance). Stacking
+   order stays the Figma order. */
+.outro-thumb { cursor: pointer; outline: none; }
+.outro-thumb > .fx { transition: transform 0.28s cubic-bezier(0.22, 0.61, 0.36, 1); }
+@media (hover: hover) {
+  .outro-thumb:hover > .fx { transform: translateY(calc(-14 * var(--u))); }
+}
+.outro-thumb:focus-visible > .fx {
+  transform: translateY(calc(-14 * var(--u)));
+  outline: calc(2 * var(--u)) solid #4f60aa;
+  outline-offset: calc(2 * var(--u));
+}
+.outro-thumb.is-open { visibility: hidden; }   /* the picture is shown in the centre */
+@media (prefers-reduced-motion: reduce) {
+  .outro-thumb > .fx { transition: none; }
+}
+
+/* enlarged view (built by js/outro.js) */
+.outro-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  cursor: zoom-out;
+}
+.outro-lightbox-veil {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.62);
+}
+.outro-lightbox-img {
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: block;
+  max-width: none;
+  object-fit: cover;               /* thumbnail box -> full picture, never stretched mid-flight */
+  will-change: transform, width, height, filter;
+}
+.outro-lightbox-close {
+  position: absolute;
+  width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
