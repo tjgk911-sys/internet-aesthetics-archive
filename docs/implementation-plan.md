@@ -526,6 +526,17 @@ Desktop - 4 레이더 다각형 5개의 꼭짓점을 use_figma로 읽어 중심�
 - 키 없는 상태: 안내 문구, 그래프 접힘 / Outro 상세 보기 회귀 확인(정상)
 - 실제 Safari·실제 사용자 이미지(사진 등)로는 아직 확인하지 않음
 
+### 수정 (2026-12-01)
+- Desktop - 7 스타일 카드·설명 박스 채움: Figma 흰색 80% → `#ffffff` 불투명
+- Desktop - 6 뒤로 버튼: 창 높이에 맞춰 축소되는 프레임(`.s6-stage`) 밖으로 옮겨, 모든 창 크기에서 Desktop - 7 Search 버튼과 같은 여백 **x 58, y 51** (1920×1158 · 1512×860에서 측정 58 / 51). 프레임 위에 오도록 `z-index: 2`
+
+## 6-6. GitHub Pages 배포 (2026-12-01)
+- 저장소: https://github.com/tjgk911-sys/internet-aesthetics-archive (공개) · 사이트: **https://tjgk911-sys.github.io/internet-aesthetics-archive/**
+- `.github/workflows/pages.yml`: `main`에 push할 때마다 배포. `js/gemini-config.js`는 저장소에 없고 저장소 Secret `GEMINI_API_KEY`로 배포 때 만들어짐(소스·기록에 키 없음). `assets/source`(원본 25MB)는 배포에서 제외
+- 커밋 작성자: 기존 커밋 3개를 GitHub 계정(tjgk911-sys, no-reply 이메일)으로 바꾼 뒤 공개(파일 내용 동일). 이 저장소의 git 작성자 설정도 같은 값
+- ⚠️ 키는 공개 사이트에서 보임 → Google AI Studio / Cloud 콘솔에서 이 키를 `https://tjgk911-sys.github.io/*` 리퍼러와 Generative Language API로만 제한할 것
+- 확인: 배포 성공, 주요 파일 200 · `assets/source` 404, 라이브 주소에서 Search → 이미지 업로드 → Gemini 결과(약 3초) → 뒤로 정상
+
 ## 7. 검증 기준
 - 1920px 정적 상태가 Figma 스크린샷과 일치 (모든 에셋 위치·크기·그림자·외곽선)
 - 모든 에셋이 로컬 파일 참조 (Figma 임시 URL 0개), 129개 + 내보내기 1개가 전부 사용됨
